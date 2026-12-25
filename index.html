@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Rielera Apizaco</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="shortcut icon" href="js/tren-de-juguete.png" />
+</head>
+
+<body class="dark-mode">
+    <!-- ====== ENCABEZADO ====== -->
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="imagenes/503244390_122108838188886842_101-Photoroom.png" alt="Logo La Rielera 98.9" id="logo-img">
+                <div class="logo-text">
+                    <h1>La Rielera <span class="freq"></span> <span class="online">Apizaco</span></h1>
+                    <p>Tu mejor compañía musical</p>
+                </div>
+            </div>
+
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link"><i class="fas fa-broadcast-tower"></i> Inicio</a>
+                <a href="#noticias" class="nav-link"><i class="fas fa-newspaper"></i> Noticias</a>
+                <a href="#locutores" class="nav-link"><i class="fas fa-microphone-alt"></i> Locutores</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="header-social">
+                    <a href="https://www.facebook.com/profile.php?id=100063702536249" target="_blank" title="Facebook" class="social-icon facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@larieleraapizaco" target="_blank" title="TikTok" class="social-icon tiktok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://wa.me/2411472294" target="_blank" title="WhatsApp" class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=larielera.apizaco.app&hl=es_MX" target="_blank" title="Descargar App en Play Store" class="social-icon playstore">
+                        <i class="fab fa-google-play"></i>
+                    </a>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" title="Cambiar tema">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====== BANNER HERO ====== -->
+    <section class="hero-banner">
+        <div class="hero-slides" id="hero-slides">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1589903308904-1010c2294adc?w=1920&q=80" alt="Radio en vivo">
+                <div class="hero-overlay">
+                    <div class="hero-content">
+                        <span class="hero-badge">📻 EN VIVO</span>
+                        <h1>La Rielera <span class="hero-highlight">Apizaco</span></h1>
+                        <p class="hero-subtitle">La música que <span class="hero-underline">mueve</span> a Apizaco</p>
+                        <p class="hero-description">Sintoniza la mejor variedad musical, noticias y entretenimiento para toda la familia</p>
+                        <div class="hero-buttons">
+                            <a href="#radio-player" class="hero-btn primary"><i class="fas fa-play-circle"></i> Escuchar en vivo</a>
+                            <a href="#programacion" class="hero-btn secondary"><i class="fas fa-calendar-alt"></i> Ver programación</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="https://media.istockphoto.com/id/1308561005/es/foto/uso-de-micr%C3%B3fono-condensador-para-hacer-podcast.jpg?s=612x612&w=0&k=20&c=-pbQYkgrCWl4q8ZnVojDYF9CBPfldvVoNvQaiGQt8Hs=" alt="Locutor de radio">
+                <div class="hero-overlay">
+                    <div class="hero-content">
+                        <span class="hero-badge">🎙️ TU COMPAÑÍA</span>
+                        <h1>Buenos Días <span class="hero-highlight">Apizaco</span></h1>
+                        <p class="hero-subtitle">Despierta con la <span class="hero-underline">mejor actitud</span></p>
+                        <p class="hero-description">Acompañamos tus mañanas con la energía positiva que necesitas para empezar el día</p>
+                        <div class="hero-buttons">
+                            <a href="#radio-player" class="hero-btn primary"><i class="fas fa-play-circle"></i> Escuchar en vivo</a>
+                            <a href="#programacion" class="hero-btn secondary"><i class="fas fa-calendar-alt"></i> Ver programación</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=1920&q=80" alt="Música en vivo">
+                <div class="hero-overlay">
+                    <div class="hero-content">
+                        <span class="hero-badge">🎵 24 HORAS</span>
+                        <h1>La mejor <span class="hero-highlight">música</span></h1>
+                        <p class="hero-subtitle">Sin interrupciones, <span class="hero-underline">siempre contigo</span></p>
+                        <p class="hero-description">Disfruta de una selección musical única que te hará vibrar en cualquier momento del día</p>
+                        <div class="hero-buttons">
+                            <a href="#radio-player" class="hero-btn primary"><i class="fas fa-play-circle"></i> Escuchar en vivo</a>
+                            <a href="#programacion" class="hero-btn secondary"><i class="fas fa-calendar-alt"></i> Ver programación</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-controls">
+            <button class="hero-dot active" data-index="0"></button>
+            <button class="hero-dot" data-index="1"></button>
+            <button class="hero-dot" data-index="2"></button>
+        </div>
+        <button class="hero-arrow hero-arrow-left" id="hero-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-arrow hero-arrow-right" id="hero-next"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- ====== CARRUSEL DE PUBLICIDAD ====== -->
+    <div class="main-carousel">
+        <h2 class="carousel-title"><i class="fas fa-ad"></i> Publicidad Destacada</h2>
+        <div class="carousel-container">
+            <div class="carousel-slides" id="main-carousel-slides">
+                <div class="carousel-slide"><img src="imagenes/publicidad1.jpeg" alt="Publicidad 1"></div>
+                <div class="carousel-slide"><img src="imagenes/publicidad2.jpeg" alt="Publicidad 2"></div>
+                <div class="carousel-slide"><img src="imagenes/publicidad3.jpeg" alt="Publicidad 3"></div>
+                <div class="carousel-slide"><img src="imagenes/publicidad4.jpeg" alt="Publicidad 4"></div>
+                <div class="carousel-slide"><img src="imagenes/publicidad5.jpeg" alt="Publicidad 5"></div>
+                <div class="carousel-slide"><img src="imagenes/publicidad6.jpeg" alt="Publicidad 6"></div>
+                <div class="carousel-slide"><img src="imagenes/publicidad7.jpeg" alt="Publicidad 7"></div>
+
+            </div>
+        </div>
+        <div class="carousel-controls">
+            <button class="carousel-btn" id="main-prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn" id="main-next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="carousel-indicators" id="main-carousel-indicators"></div>
+    </div>
+
+    <!-- ====== CONTENIDO PRINCIPAL ====== -->
+    <div class="main-container">
+        <main class="content-area">
+            <div class="radio-player" id="radio-player">
+                <h2><i class="fas fa-broadcast-tower"></i> Transmisión en Vivo</h2>
+                <audio id="radio-stream" preload="auto">
+                    <source src="https://stream.zeno.fm/4e68b4cw24zuv" type="audio/mpeg">
+                    Tu navegador no soporta el reproductor de audio.
+                </audio>
+                <div class="player-controls">
+                    <div class="main-controls">
+                        <button id="play-btn"><i class="fas fa-play"></i></button>
+                        <button id="mute-btn"><i class="fas fa-volume-up"></i></button>
+                    </div>
+                    <div class="volume-container">
+                        <i class="fas fa-volume-down"></i>
+                        <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.7">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                </div>
+                <p class="now-playing">En vivo: <span id="current-song">La mejor música para ti</span></p>
+                <div id="play-instruction" style="text-align: center;"></div>
+            </div>
+
+            <div class="viewer-container" id="noticias">
+                <div class="viewer-wrapper">
+                    <div class="viewer-header">
+                        <i class="fas fa-newspaper"></i>
+                        <h3>Entérate con la Rielera</h3>
+                    </div>
+                    <iframe class="viewer-frame" id="news-viewer" src="https://radioutt.blogspot.com/search/label/noticias" title="Visor de Noticias"></iframe>
+                    <div class="viewer-controls">
+                        <button class="viewer-btn" id="refresh-news"><i class="fas fa-sync-alt"></i> Actualizar</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <!-- ====== PANEL ESTÁS ESCUCHANDO (reemplazo de Facebook) ====== -->
+            <div class="ad-sidebar listening-panel">
+                <h3><i class="fas fa-headphones"></i> Estás Escuchando</h3>
+
+                <div class="listening-visual">
+                    <div class="equalizer">
+                        <span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="listening-rings">
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="ring ring-3"></div>
+                        <div class="listening-center">
+                            <i class="fas fa-broadcast-tower"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="listening-title">La Rielera <span>Apizaco</span></p>
+                <p class="listening-subtitle">Transmitiendo en vivo 24/7</p>
+
+                <div class="listening-badge">
+                    <span class="live-dot"></span> EN VIVO
+                </div>
+            </div>
+
+            <div class="contact-widget">
+                <h3><i class="fas fa-headset"></i> Contáctanos</h3>
+                <div class="contact-methods">
+                    <div class="contact-item"><i class="fab fa-whatsapp contact-icon"></i><span>2411472294</span></div>
+                    <div class="contact-item"><i class="fas fa-envelope contact-icon"></i><span>larielera98.9@gmail.com</span></div>
+                    <div class="contact-item"><i class="fab fa-facebook contact-icon"></i><span>Rielera Apizaco</span></div>
+                </div>
+            </div>
+
+            <div class="social-container">
+                <h2><i class="fas fa-hashtag"></i> Síguenos</h2>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100063702536249" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@larieleraapizaco" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/2411472294" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://play.google.com/store/apps/details?id=larielera.apizaco.app&hl=es_MX" target="_blank"><i class="fab fa-google-play"></i></a>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- ====== LOCUTORES: 5 ARRIBA + 4 ABAJO ====== -->
+    <!-- ============================================================ -->
+    <section class="programacion" id="locutores">
+        <h2 class="programacion-titulo">
+            <span class="titulo-carga izquierda">
+                <span class="punto"></span><span class="punto"></span><span class="punto"></span>
+            </span>
+            <span class="titulo-texto">
+                <i class="fas fa-microphone-alt"></i> LOCUTORES <i class="fas fa-microphone-alt"></i>
+            </span>
+            <span class="titulo-carga derecha">
+                <span class="punto"></span><span class="punto"></span><span class="punto"></span>
+            </span>
+        </h2>
+
+        <p class="locutores-subtitulo">Conoce a la voz detrás de La Rielera, los locutores que te acompañan todos los días</p>
+
+        <div class="locutores-wrapper">
+            <div class="locutores-fila">
+                <div class="programa programa-posicion-1">
+                    <img src="imagenes/LOCUTORES/l1.jpeg" alt="Locutor 1">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="programa programa-posicion-2">
+                    <img src="imagenes/LOCUTORES/l2.jpeg" alt="Locutor 2">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="programa programa-posicion-3">
+                    <img src="imagenes/LOCUTORES/l3.jpeg" alt="Locutor 3">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="programa programa-posicion-4">
+                    <img src="imagenes/LOCUTORES/l4.jpeg" alt="Locutor 4">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="programa programa-posicion-5">
+                    <img src="imagenes/LOCUTORES/l5.jpeg" alt="Locutor 5">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+            </div>
+
+            <div class="locutores-fila">
+                <div class="programa programa-posicion-6">
+                    <img src="imagenes/LOCUTORES/l6.jpeg" alt="Locutor 6">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="programa programa-posicion-7">
+                    <img src="imagenes/LOCUTORES/l7.jpeg" alt="Locutor 7">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="programa programa-posicion-8">
+                    <img src="imagenes/LOCUTORES/18.jpeg" alt="Locutor 8">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+                <div class="programa programa-posicion-9">
+                    <img src="imagenes/LOCUTORES/l9.jpeg" alt="Locutor 9">
+                    <div class="circulo-tren"><i class="fas fa-microphone"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <div class="footer-images">
+                    <img src="imagenes/503244390_122108838188886842_101-Photoroom.png" alt="La Rielera Apizaco">
+                    <img src="js/uttlogo2.png" alt="Zorb FM">
+                </div>
+                <p>La Rielera Apizaco - Tu estación favorita con la mejor música y programación las 24 horas.</p>
+                <p>Transmitiendo desde Apizaco para todo el mundo a través de nuestra señal online.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <a href="https://wa.me/2411472294" target="_blank"><i class="fab fa-whatsapp"></i> Escríbenos por WhatsApp</a>
+                <a href="mailto:larielera98.9@gmail.com"><i class="fas fa-envelope"></i> larielera98.9@gmail.com</a>
+                <a href="https://www.facebook.com/profile.php?id=100063702536249" target="_blank"><i class="fab fa-facebook"></i> Rielera Apizaco</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; ®Zorb FM - Productora de Medios Digitales | <a href="#" style="color:rgba(255,255,255,0.7);">Términos y Condiciones</a> | <a href="#" style="color:rgba(255,255,255,0.7);">Política de Privacidad</a></p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
